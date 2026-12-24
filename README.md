@@ -527,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/anushkadevangswami-sketch/leetcode-solutions/tree/master/0175-combine-two-tables) |
+| [0595-big-countries](https://github.com/anushkadevangswami-sketch/leetcode-solutions/tree/master/0595-big-countries) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/anushkadevangswami-sketch/leetcode-solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1179-reformat-department-table](https://github.com/anushkadevangswami-sketch/leetcode-solutions/tree/master/1179-reformat-department-table) |
 ## Impartial Game
